@@ -1,5 +1,5 @@
 [project]
-name = "vlc-mcp-server"
+name = "iflow-mcp_piebro_vlc-mcp-server"
 dynamic = ["version"]
 description = "An MCP (Model Contex Protocol) Server to play and control movies using VLC."
 readme = "README.md"
